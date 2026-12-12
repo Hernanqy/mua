@@ -1,0 +1,24 @@
+#demos{scroll-margin-top:80px}
+.mua-gallery{background:radial-gradient(ellipse at 88% 10%,#07343e80,transparent 54%),#080b10;padding:clamp(50px,6vw,90px) max(var(--page-pad),calc(50vw - 660px)) clamp(62px,7vw,112px);color:#f0f3f4}
+.mua-gallery .eyebrow{color:var(--turq);margin:0 0 16px;font-size:13px;letter-spacing:.19em;text-transform:uppercase}
+#mua-videos{font:800 clamp(43px,5.5vw,84px)/1 Arial,sans-serif;letter-spacing:-.065em;margin:0 0 clamp(30px,4vw,56px)}
+#mua-videos span{color:var(--turq)}
+.mua-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.3vw,38px)}
+.mua-reel{border:0;padding:0;cursor:pointer;display:block;text-align:left;background:none;color:inherit;font:inherit;align-self:start}
+.mua-shot{position:relative;overflow:hidden;display:block;aspect-ratio:72/53;border-radius:16px;background:#14222b}
+.mua-shot img{width:100%;height:100%;display:block;object-fit:cover}
+.mua-shot::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 54%,#030b18a6);pointer-events:none}
+.mua-watch,.mua-duration{position:absolute;bottom:15px;z-index:1;display:grid;place-items:center}
+.mua-watch{left:16px;border-radius:50%;width:49px;height:49px;background:var(--turq);color:#08131a}
+.mua-duration{right:14px;color:#fff;background:#070d15c9;padding:5px 9px;border-radius:7px;font:600 13px/1.2 Arial,sans-serif}
+.mua-name,.mua-tag{display:block}
+.mua-name{font:700 clamp(21px,2vw,31px)/1.15 Arial,sans-serif;letter-spacing:-.045em;margin-top:20px}
+.mua-tag{margin-top:7px;font-size:16px;color:#b8cad0}
+.mua-reel:focus-visible{outline:3px solid var(--turq);outline-offset:7px}
+.mua-reel:is(:hover,:focus-visible) .mua-name{color:var(--turq)}
+#film.mua-vertical{width:min(96vw,550px);max-height:96dvh;color:white}
+#film.mua-vertical #filmPlayer{height:min(68dvh,165vw);max-height:none;aspect-ratio:9/16;object-fit:contain}
+#film.mua-vertical .film-foot{display:block}
+#film.mua-vertical .film-foot p{margin:0 0 6px}
+@media(prefers-reduced-motion:no-preference){.mua-shot img{transition:transform .4s}.mua-reel:hover img{transform:scale(1.045)}}
+@media(max-width:760px){.mua-grid{grid-template-columns:1fr;gap:34px}.mua-name{margin-top:14px;font-size:25px}#demos{scroll-margin-top:65px}}
